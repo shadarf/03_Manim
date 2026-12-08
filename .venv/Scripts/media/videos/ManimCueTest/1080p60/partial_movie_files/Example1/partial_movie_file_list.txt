@@ -1,0 +1,5 @@
+# This file records the segment order used by Manim.
+file 'file:D:/1_ProjDir/03_Manim/.venv/Scripts/media/videos/ManimCueTest/1080p60/partial_movie_files/Example1/1f99ccc16e3e62dad68cda698d21e67ebc11b641858c75e1ae26b82b2328ff8a.mp4'
+file 'file:D:/1_ProjDir/03_Manim/.venv/Scripts/media/videos/ManimCueTest/1080p60/partial_movie_files/Example1/c8ec0dfadc9a23c5aba24c713ed9a08cd4b402dbea06c2c8a4f86d42fee36114.mp4'
+file 'file:D:/1_ProjDir/03_Manim/.venv/Scripts/media/videos/ManimCueTest/1080p60/partial_movie_files/Example1/6b9bfb17d61fcec0d259cf383bb6e13a19afeb28e7e5855c144e231bec72ba56.mp4'
+file 'file:D:/1_ProjDir/03_Manim/.venv/Scripts/media/videos/ManimCueTest/1080p60/partial_movie_files/Example1/f99e5284ac47bef207b0af8b1d88e0990bc0b1704ccbfca5d62e979f8879c4c2.mp4'

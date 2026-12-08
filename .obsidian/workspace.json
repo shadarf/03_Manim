@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "006a5b58fa6bf7ef",
+        "id": "2e047ccd215eab5c",
         "type": "tabs",
         "children": [
           {
-            "id": "4e2c007d6aeaa1bc",
+            "id": "a6ab840858b8f77b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "TroubleShooting.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "TroubleShooting"
             }
           }
         ]
@@ -88,6 +92,7 @@
       {
         "id": "efe112cd22156f9d",
         "type": "tabs",
+        "dimension": 79.52380952380952,
         "children": [
           {
             "id": "d51af0d2414ccf9e",
@@ -215,11 +220,28 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 8
+      },
+      {
+        "id": "626fa1b506c9165b",
+        "type": "tabs",
+        "dimension": 20.476190476190474,
+        "children": [
+          {
+            "id": "4e2c007d6aeaa1bc",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 313.5
+    "width": 396.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,21 +256,22 @@
       "obsidian-day-planner:Open Timeline": false
     }
   },
-  "active": "41da4f12192cc667",
+  "active": "a6ab840858b8f77b",
   "lastOpenFiles": [
+    "TroubleShooting.md",
+    "media/videos/ManimCueTest/480p15/Example1.mp4",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/partial_movie_file_list.txt",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/aa6da99ce3bd78f13aedaf40367b41986d79204000404f8720cc7ed94c925cdc.mp4",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/b714581decdb89ec9a31afe4075418a1344da3ec5d6a2c2002f1abf19e48ec6d.mp4",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/5f9cc341c9cf9c81442f8d9a33f749fc25123e2071a058e99392e88a2630a55e.mp4",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/f1c46396f0b74d4c2f01b561968a417d8b048c04be1fdd797e0e44abc63f03c0.mp4",
+    "media/videos/ManimCueTest/480p15/partial_movie_files/Example1",
+    "media/videos/ManimCueTest/480p15/partial_movie_files",
+    "media/videos/ManimCueTest/480p15",
+    "media/videos/ManimCueTest",
     "DailyTasks/2026-10-14.md",
     "README.md",
-    "01_LearnManim/notebooks/media/jupyter/Example1@2026-12-05@22-05-01.mp4",
     "DailyTasks/2026-12-05.md",
-    "01_LearnManim/notebooks/media/jupyter",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/Example1.mp4",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1/partial_movie_file_list.txt",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1/8727962f5b23e7c509eaee5c8c7050677696c52457bb7b71f304116ffe2b2cc3.mp4",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1/b60cb39b29d9f80a6674497ac598b9b08e23f87987d058be76141ddb9dca3019.mp4",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1/e313c142cf0d65198788ea8e89c09d4aa79442b028e342ae3cb9e0d9a92b76ef.mp4",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1/32307f0a7d076bc06f3fbe4c87cf4cce47c248839f6b7e5f8ac184f52eaadd02.mp4",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files/Example1",
-    "01_LearnManim/notebooks/media/videos/notebooks/480p15/partial_movie_files",
     "Unbenannt.md"
   ]
 }
