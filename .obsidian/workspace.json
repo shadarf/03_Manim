@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TroubleShooting.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TroubleShooting"
+              "title": "README"
             }
           }
         ]
@@ -259,6 +259,7 @@
   "active": "a6ab840858b8f77b",
   "lastOpenFiles": [
     "TroubleShooting.md",
+    "README.md",
     "media/videos/ManimCueTest/480p15/Example1.mp4",
     "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/partial_movie_file_list.txt",
     "media/videos/ManimCueTest/480p15/partial_movie_files/Example1/aa6da99ce3bd78f13aedaf40367b41986d79204000404f8720cc7ed94c925cdc.mp4",
@@ -270,7 +271,6 @@
     "media/videos/ManimCueTest/480p15",
     "media/videos/ManimCueTest",
     "DailyTasks/2026-10-14.md",
-    "README.md",
     "DailyTasks/2026-12-05.md",
     "Unbenannt.md"
   ]

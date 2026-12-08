@@ -10,9 +10,11 @@ This repo is a simple attempt to collect easy resources about how to learn manim
 
 ----
 
-I will update this as I go along as well ... 
 
+[08-12-2026]
 
+- [1] Updated Manim version to (v 0.30.0a1) and fixed the path problem.
+- [2] Added Obsidian vault to the project.  
 
 ---
 
