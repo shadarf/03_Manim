@@ -21,7 +21,7 @@ This repo is a simple attempt to collect easy resources about how to learn manim
 ## Tasks: 
 
 - [ ] B.H. Tutorials: 
-	- [ ] tut 1.
+	- [1] tut 1.
 	- [ ] tut 2.
 	- [ ] tut 3.
 	- [ ] tut 4.

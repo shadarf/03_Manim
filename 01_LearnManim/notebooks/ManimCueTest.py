@@ -17,7 +17,7 @@ class Example1(Scene):
         self.wait(1)
 
 
-# Tutorial 1: 
+# Tutorial 1: Link: https://www.youtube.com/watch?v=rUsUrbWb2D4&t=510s
 
 class FirstExample(Scene):
     def construct(self):
@@ -30,3 +30,13 @@ class FirstExample(Scene):
         # to animate them, I can simply use the play command.
 
         self.play(Create(blue_circle), Create(yellow_square))
+
+
+class SecondExample(Scene):
+    def construct(self):
+        ax    = Axes(x_range = (-3,3), y_range = (-3,3))
+        curve = ax.plot(lambda x: (x+2)*x*(x-2)/2, color = ORANGE)
+        area  = ax.get_area(curve, x_range = (-2,0.3), color = GREEN, opacity = 0.5)
+        self.add(ax, curve, area)
+
+
